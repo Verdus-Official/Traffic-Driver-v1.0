@@ -1,0 +1,16 @@
+Traffic-Driver-v1.0 (stable version)
+​This update introduces full multilingual support, a rebalanced and smarter police chase AI, and a more intense emergency shoulder rule.
+​What's New & Changed
+​6-Language Support (Settings → Language): The entire interface—including menus, buttons, HUD indicators, warnings, and game-over screens—can now be switched dynamically between Turkish, English, German, Indonesian, Japanese, and Chinese.
+​Smart & Balanced Police AI:
+​Police no longer clip through your car; solid collision physics (AABB push-apart) and gradual damage cooldowns have been added.
+​Units spawn fairly behind you at matched speeds with smooth rubber-banding.
+​Instead of simply chasing straight ahead, they now use flanking/boxing-in, cut-off, and rolling roadblock tactics.
+​Sideswipe takedowns and a gradual Busted meter are active.
+​Emergency Shoulder Rule (2 Seconds): The time limit for staying on the right emergency shoulder has been lowered from 5 seconds to 2.0 seconds. Returning to a normal lane before time runs out resets the timer; exceeding 2 seconds triggers an explosion with fire/smoke particles and sound effects, ending the game.
+​Existing Features
+​5 Detailed 3D Cars: Toyota Supra MK4, Mazda RX-7 FD3S (with working pop-up headlights), Nissan 370Z Widebody (with a toggleable GT wing), Nissan Skyline GT-R R34, and BMW M3 GTR E46 (complete with a 360° garage preview).
+​Game Modes & Difficulty: 1–4 lane options, One-Way, Two-Way, Time Attack, Police Chase, and 5 difficulty levels (Z1–Z5).
+​Environment & Audio: Day/Sunset/Night cycles, Dry/Wet road conditions, Turkish highway signs, roadside apartments and houses, broken-down cars with blinking hazard lights on the shoulder, 6 offline-ready Web Audio music tracks (+ support for loading your own MP3/WAV/OGG files), and a drag-and-drop 8-button HUD editor.
+​Stability: Sequential CDN fallback (unpkg → jsdelivr → cdnjs), mobile-friendly WebGL rendering with a maximum of 3 lights, and an error diagnostic screen.
+​(Note: Because Three.js is loaded via external CDNs, an internet connection is required on the first load.)
