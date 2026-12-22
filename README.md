@@ -7,3 +7,4 @@ Key Features
 ​Dynamic Environments: Race through Day, Sunset, and Night cycles with Dry or Wet road conditions, highway signs, roadside apartments and houses, skyscrapers, and occasional broken-down cars with blinking hazard lights on the shoulder.
 ​Audio & Custom Controls: Enjoy custom synthesized engine notes, 6 offline-ready music tracks (plus support for loading your own MP3/WAV/OGG files), and a drag-and-drop button editor to customize your touch layout.
 ​(Note: The game features a Turkish interface and requires an internet connection on the first load to fetch Three.js from external CDNs, unless the library is bundled locally.)
+(NOTE: PRESS THE RELEASES BUTTON FOR NEW VERSIONS...)
